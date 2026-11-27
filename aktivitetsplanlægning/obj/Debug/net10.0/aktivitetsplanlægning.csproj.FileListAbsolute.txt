@@ -1,0 +1,14 @@
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.GeneratedMSBuildEditorConfig.editorconfig
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.AssemblyInfoInputs.cache
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.AssemblyInfo.cs
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.csproj.CoreCompileInputs.cache
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/bin/Debug/net10.0/aktivitetsplanlægning
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/bin/Debug/net10.0/aktivitetsplanlægning.deps.json
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/bin/Debug/net10.0/aktivitetsplanlægning.runtimeconfig.json
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/bin/Debug/net10.0/aktivitetsplanlægning.dll
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/bin/Debug/net10.0/aktivitetsplanlægning.pdb
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.dll
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/refint/aktivitetsplanlægning.dll
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.pdb
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/aktivitetsplanlægning.genruntimeconfig.cache
+/home/viknesh/Nextcloud/Software Technology notes/Algoritmer og datastrukturer/Lecture-10/aktivitetsplanlægning/obj/Debug/net10.0/ref/aktivitetsplanlægning.dll
